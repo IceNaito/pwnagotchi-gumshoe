@@ -1,0 +1,119 @@
+{
+  "ports": [
+    21, 22, 23, 53, 80, 139, 443, 445, 515, 548, 554, 631,
+    1883, 2049, 3306, 3389, 5000, 5001, 5432, 5900, 7000,
+    8000, 8006, 8008, 8009, 8080, 8291, 8443, 9100, 37777, 62078
+  ],
+  "service_overrides": {
+    "5000": "upnp/dsm",
+    "5001": "dsm-tls",
+    "7000": "airplay",
+    "8000": "hikvision/http",
+    "8006": "proxmox",
+    "8008": "cast",
+    "8009": "cast-tls",
+    "8291": "winbox",
+    "9100": "jetdirect",
+    "37777": "dahua",
+    "62078": "ios-sync"
+  },
+  "http_probe_ports": [80, 8080, 443, 8443, 631, 5000, 8006, 8008],
+  "tls_ports": [443, 8443, 5001, 8006],
+  "oui_overrides": {
+    "000691": "PT Inovacao / MEO",
+    "E8136E": "Vodafone / Huawei",
+    "D040EF": "Daikin / Murata",
+    "04C461": "Daikin"
+  },
+  "classification": {
+    "router_keywords": [
+      "routeros", "luci", "openwrt", "technicolor", "sagemcom",
+      "altice", "meo", "pt inovacao", "vodafone", "archer",
+      "fritz", "edgeos", "pfsense", "opnsense"
+    ],
+    "ap_vendors": [
+      "ubiquiti", "mikrotik", "tp-link", "netgear", "aruba",
+      "ruckus", "meraki", "d-link", "cisco", "eero"
+    ],
+    "printer_vendors": [
+      "hewlett packard", "hp inc", "brother", "epson", "canon",
+      "zebra", "lexmark", "kyocera", "xerox", "ricoh"
+    ],
+    "printer_keywords": [
+      "laserjet", "officejet", "deskjet", "epson", "brw", "npi", "jetdirect", "cups"
+    ],
+    "nas_vendors": ["synology", "qnap", "buffalo"],
+    "nas_keywords": ["diskstation", "truenas", "freenas", "unraid", "openmediavault"],
+    "hypervisor_vendors": ["vmware", "qemu", "xensource", "proxmox", "parallels"],
+    "hypervisor_keywords": ["proxmox", "esxi", "vsphere", "portainer"],
+    "sbc_vendors": ["raspberry pi", "radxa", "shenzhen xunlong", "hardkernel"],
+    "camera_keywords": [
+      "hikvision", "dahua", "reolink", "axis", "amcrest", "ezviz", "foscam", "ipcam", "nvr"
+    ],
+    "console_keywords": [
+      "nintendo", "sony interactive", "playstation", "xbox", "valve", "steamdeck"
+    ],
+    "media_keywords": [
+      "chromecast", "roku", "firetv", "sonos", "bravia", "webos",
+      "lg electronics", "tizen", "apple-tv", "shield"
+    ],
+    "iot_keywords": [
+      "espressif", "daikin", "philips lighting", "philips hue", "signify",
+      "tuya", "shelly", "tasmota", "tapo", "yeelight", "ecobee",
+      "amazon technologies", "ring"
+    ],
+    "phone_vendors": ["samsung", "xiaomi", "motorola", "oneplus", "oppo", "vivo", "realme"],
+    "phone_keywords": ["iphone", "ipad", "galaxy", "android", "redmi", "pixel", "poco", "moto", "oneplus"],
+    "mac_keywords": ["macbook", "imac", "mac-mini", "mac-studio", "macpro"],
+    "windows_keywords": ["desktop-", "laptop-", "win-"],
+    "linux_keywords": ["ubuntu", "debian", "kali", "fedora", "archlinux", "openssh", "thinkpad"],
+    "pc_vendors": ["intel", "realtek", "asustek", "dell", "lenovo", "micro-star", "gigabyte", "liteon", "azurewave"]
+  },
+  "voice": {
+    "faces": {
+      "joining": "(⌐■_☉)",
+      "dhcp": "(⌐⊙_☉)",
+      "scanning": "(⚆_⚆)⌕",
+      "found": "(⌐⊙‿⊙)",
+      "empty": "( ◔_◔)",
+      "failed": "(╥☁╥ )",
+      "leaving": "(◔_◔ )"
+    },
+    "lines": {
+      "joining": [
+        "Flipping up my trenchcoat outside {ssid} ...",
+        "Jiggling the back door on {ssid} ...",
+        "Slipping past the bouncer at {ssid} ...",
+        "Picking the lock on {ssid} ..."
+      ],
+      "dhcp": [
+        "Forging press credentials for {ssid} ...",
+        "Talking {ssid}'s desk clerk into a room key ...",
+        "Grabbing a cover alias on {ssid} ..."
+      ],
+      "scanning": [
+        "Shining my flashlight around {ssid} ({ip}) ...",
+        "Dusting {ssid}'s parlor for prints ...",
+        "Tailin' suspects inside {ssid} ({ip}) ...",
+        "Snooping through {ssid}'s filing cabinets ..."
+      ],
+      "found": [
+        "Case cracked on {ssid}: {count} suspect{plural} ({summary})",
+        "Pinned {count} lead{plural} to {ssid}'s corkboard! ({summary})",
+        "Dossier filed on {ssid}: {count} mug{plural} ({summary})"
+      ],
+      "empty": [
+        "Cold trail in {ssid} ... place is a ghost town.",
+        "Nothin' but tumbleweeds inside {ssid} ..."
+      ],
+      "failed": [
+        "Door's deadbolted at {ssid}. Rain check ...",
+        "Cover blown in {ssid}'s lobby :/"
+      ],
+      "leaving": [
+        "Tipping my fedora & slipping out of {ssid} ...",
+        "Wiping my prints & vanishing into the fog ..."
+      ]
+    }
+  }
+}

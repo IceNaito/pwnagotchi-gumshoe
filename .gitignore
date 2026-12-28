@@ -1,0 +1,7 @@
+.pwn/
+.vscode/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+AGENTS.md
+.env
